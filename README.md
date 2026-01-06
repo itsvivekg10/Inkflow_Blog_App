@@ -1,5 +1,7 @@
 https://github.com/itsvivekg10/inkflow-backendsystem
-Overview
+
+
+
 InkFlow is a modern, AI-powered blogging platform that allows users to create, manage, and discover high-quality blog posts. The backend is built with Node.js, Express.js, and MongoDB, and integrates AI capabilities to assist users in generating content, suggesting improvements, and enhancing their writing workflow.
 This backend handles authentication, user management , AI content generation, and seamless interaction with the frontend.
 
