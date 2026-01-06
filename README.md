@@ -1,16 +1,58 @@
-# React + Vite
+https://github.com/itsvivekg10/inkflow-backendsystem
+Overview
+InkFlow is a modern, AI-powered blogging platform that allows users to create, manage, and discover high-quality blog posts. The backend is built with Node.js, Express.js, and MongoDB, and integrates AI capabilities to assist users in generating content, suggesting improvements, and enhancing their writing workflow.
+This backend handles authentication, user management , AI content generation, and seamless interaction with the frontend.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Features
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+User Authentication & Authorization
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Sign up, login, and secure access using JWT.
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+Blog Management
+
+
+Create, read, update, and delete blogs.
+
+
+Support for draft and published blog statuses.
+
+
+
+
+AI Integration
+
+
+AI-powered content suggestions and blog generation.
+
+
+
+
+
+Comment System
+
+
+Users can comment on blogs and interact with other users.
+
+
+
+
+Organize blogs with categories and tags for better discovery.
+
+
+
+
+Search 
+
+
+Search blogs by title, category
+
+
+RESTful API
+
+
